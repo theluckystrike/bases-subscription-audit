@@ -1,0 +1,11 @@
+{
+	"id": "bases-subscription-audit",
+	"name": "Bases Subscription Audit",
+	"version": "1.0.0",
+	"minAppVersion": "1.13.4",
+	"description": "Recurring SaaS and personal subscription tracker over Bases files with annualized cost normalization, renewal alerts, and Pro savings-audit CSV export.",
+	"author": "Michael Lip",
+	"authorUrl": "https://github.com/theluckystrike",
+	"fundingUrl": "https://github.com/sponsors/theluckystrike/sponsorships?tier_id=690565",
+	"isDesktopOnly": false
+}
